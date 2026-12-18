@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🧟 ZOMBIE SURVIVAL</h1>
+    <p>Fight the undead. Stay alive. Survive the apocalypse.</p>
+
+    <div class="dashboard">
+        <span>❤️ Health: <b id="health">100</b></span>
+        <span>🏆 Score: <b id="score">0</b></span>
+        <span>⏱️ Time: <b id="time">0</b>s</span>
+        <span>🔥 Level: <b id="level">1</b></span>
+    </div>
+
+    <div class="game-container">
+
+        <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+        <div id="gameOverlay">
+            <h2 id="gameTitle">SURVIVE THE APOCALYPSE</h2>
+            <p id="gameMessage">Are you ready to face the zombies?</p>
+            <button id="startButton">START GAME</button>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <h3>Game Controls</h3>
+        <p>W A S D or Arrow Keys - Move</p>
+        <p>Mouse - Aim | Left Click - Shoot</p>
+    </div>
+
+    <section class="leaderboard">
+        <h2>🏆 Leaderboard</h2>
+        <ol id="leaderboard"></ol>
+    </section>
+
+    <footer>
+        Zombie Survival | DevOps Project
+    </footer>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
